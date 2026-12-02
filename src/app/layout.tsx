@@ -9,6 +9,7 @@ import HeroSection from "./components/HeroSection";
 import RisingProduct from "./components/RisingProduct";
 import { ProductProvider } from "./context/ProductContext";
 import FallingProduct from "./components/FallingProduct";
+import AllProducts from "./components/AllProducts";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -40,7 +41,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Marquee />
           <HeroSection />
           <RisingProduct />
-          <FallingProduct />;
+          <FallingProduct />
+          <AllProducts />
           {children}
 
           <Toaster />
