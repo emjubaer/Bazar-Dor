@@ -3,9 +3,11 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { ICategory } from '../types/categoryTypes';
 
 const NavLinks = () => {
+    const pathname = usePathname();
     const [categories, setCategories] = useState<ICategory[]>([]);
     const [loading, setLoading] = useState(true);
 
@@ -44,11 +46,17 @@ const NavLinks = () => {
         <nav className="border-t border-gray-100">
             <ul className="flex items-center gap-2 overflow-x-auto px-4 py-3 scrollbar-hide">
 
-                {categories.map((category) => (
+                {categories.map((category) => {
+                    const isActive = pathname === `/category/${category.id}`;
+                    return (
                     <li key={category.id} className="shrink-0">
                         <Link
                             href={`/category/${category.id}`}
-                            className="flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium text-gray-600 transition hover:bg-green-50 hover:text-green-700"
+                            className={`flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium transition ${
+                                isActive
+                                    ? "bg-[#078b42] text-white shadow-sm"
+                                    : "text-gray-600 hover:bg-green-50 hover:text-green-700"
+                            }`}
                         >
                             <span className="text-lg">
                                 {category.icon}
@@ -57,7 +65,8 @@ const NavLinks = () => {
                             <span>{category.nameBn}</span>
                         </Link>
                     </li>
-                ))}
+                    );
+                })}
 
             </ul>
         </nav>

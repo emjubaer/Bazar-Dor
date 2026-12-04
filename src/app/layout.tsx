@@ -10,6 +10,7 @@ import RisingProduct from "./components/RisingProduct";
 import { ProductProvider } from "./context/ProductContext";
 import FallingProduct from "./components/FallingProduct";
 import AllProducts from "./components/AllProducts";
+import Footer from "./components/Footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -37,21 +38,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <ProductProvider>
           <Suspense fallback={<div>Loading...</div>}>
             <Header />
+            <Marquee />
           </Suspense>
-          <Marquee />
-          <HeroSection />
-          <RisingProduct />
-          <FallingProduct />
-          <AllProducts />
           {children}
-
+          
           <Toaster />
+        <Footer />
         </ProductProvider>
-
-        {/* <footer className="py-6 text-center text-sm text-muted-foreground">
-          &copy; {new Date().getFullYear()} Bazar Dor. All rights reserved.
-        </footer> */}
-
       </body>
     </html>
   );

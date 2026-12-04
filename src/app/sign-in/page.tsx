@@ -32,7 +32,7 @@ const SignIn = () => {
     };
 
     return (
-        <div className="min-h-screen bg-[#f1f6f1] flex flex-col items-center justify-center px-4 py-8">
+        <div className="min-h-screen bg-[#f1f6f1] flex flex-col items-center justify-center px-4">
 
             {/* Header */}
             <div className="text-center mb-6">
@@ -45,12 +45,12 @@ const SignIn = () => {
                 </p>
             </div>
 
-            {/* Login Card */}
+         
             <div className="w-full max-w-[460px] bg-[#fbfdfb] border border-[#dfe8df] rounded-2xl p-6 sm:p-8">
 
                 <form onSubmit={handleSubmit} className="space-y-4">
 
-                    {/* Email */}
+             
                     <div>
                         <label className="block text-sm font-semibold text-[#26332a] mb-2">
                             ইমেইল
@@ -66,7 +66,7 @@ const SignIn = () => {
                         />
                     </div>
 
-                    {/* Password */}
+            
                     <div>
                         <label className="block text-sm font-semibold text-[#26332a] mb-2">
                             পাসওয়ার্ড
@@ -83,7 +83,7 @@ const SignIn = () => {
                         />
                     </div>
 
-                    {/* Submit Button */}
+                 
                     <button
                         type="submit"
                         className="w-full h-10 mt-2 rounded-lg bg-[#078b42] hover:bg-[#067a39] text-white font-semibold text-sm shadow-md shadow-emerald-800/20 transition-all duration-200 active:scale-[0.99]"
@@ -93,7 +93,7 @@ const SignIn = () => {
 
                 </form>
 
-                {/* Divider */}
+          
                 <div className="flex items-center gap-4 my-6">
                     <div className="flex-1 h-[2px] bg-[#e1e7e1]" />
 
@@ -107,7 +107,7 @@ const SignIn = () => {
                 {/* Social Login */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
 
-                    {/* Google */}
+
                     <button
                         type="button"
                         className="w-full min-w-0 h-10 flex items-center justify-center gap-1 rounded-lg border border-[#dfe8df] hover:bg-gray-50 text-[#27342b] text-xs sm:text-sm font-semibold transition"
@@ -128,7 +128,7 @@ const SignIn = () => {
                         <span>Google দিয়ে চালিয়ে যান</span>
                     </button>
 
-                    {/* GitHub */}
+
                     <button
                         type="button"
                         className="w-full min-w-0 h-10 flex items-center justify-center gap-1 rounded-lg border border-[#dfe8df] hover:bg-gray-50 text-[#27342b] text-xs sm:text-sm font-semibold transition"
@@ -150,7 +150,7 @@ const SignIn = () => {
 
                 </div>
 
-                {/* Sign Up */}
+              
                 <p className="text-center text-sm text-[#37443a] mt-5">
                     অ্যাকাউন্ট নেই?{" "}
                     <a
@@ -163,7 +163,7 @@ const SignIn = () => {
 
             </div>
 
-            {/* Back Home */}
+    
             <a
                 href="/"
                 className="text-gray-500 hover:text-emerald-700 text-sm mt-6 transition"

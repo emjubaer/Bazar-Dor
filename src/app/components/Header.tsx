@@ -87,6 +87,7 @@ const Header = () => {
             <div className="mx-auto max-w-7xl">
                 <NavLinks />
             </div>
+            
 
         </header>
     );
